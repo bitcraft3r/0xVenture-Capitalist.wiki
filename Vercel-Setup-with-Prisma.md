@@ -1,0 +1,1 @@
+3 solutions: https://www.prisma.io/docs/guides/other/troubleshooting-orm/help-articles/vercel-caching-issue
